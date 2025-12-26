@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explain My Code</title>
+    <link rel="stylesheet" href="/client/styles/main.css">
+</head>
+<body>
+    <main class="workspace">
+
+        <!-- Left Panel: Code input -->
+
+        <section class="left-panel" aria-labelledby="code-input-heading">
+            <h2 id="code-input-heading">Code Input</h2>
+
+            <label for="language" class="visually-hidden">Language</label>
+            <select id="language" class="language-selector" aria-label="Language selector">
+                <option>Python</option>
+                <option>JavaScript</option>
+                <option>Java</option>
+                <option>C#</option>
+                <option>C++</option>
+            </select>
+
+            <label for="code-editor" class="visually-hidden">Code editor</label>
+            <textarea
+                id="code-editor"
+                class="code-editor"
+                placeholder="Paste your code snippet here..."
+                aria-label="Code editor"></textarea>
+
+            <label for="question" class="visually-hidden">Question about the code</label>
+            <input
+                id="question"
+                type="text"
+                class="question-input"
+                placeholder="Any specific questions? (optional)"
+                aria-label="Optional question about the code" 
+                />
+
+            <div class="button-group">
+                <button class="explain-button">Explain Code</button>
+                <button class="clear-button">Clear</button>
+            </div>
+        </section>
+
+        <!-- Right Panel: Results -->
+
+        <aside class="right-panel" aria-labelledby="results-heading">
+            <h2 id="results-heading" class="visually-hidden">Results</h2>
+            <nav class="tabs" role="tablist" aria-label="Result tabs">
+                <button class="tab active" role="tab" aria-selected="true">Overview</button>
+                <button class="tab" role="tab">Detailed Explanation</button>
+                <button class="tab" role="tab">Time Complexity</button>
+                <button class="tab" role="tab">Suggestions</button>
+            </nav>
+
+            <div class="tab-content" role="region">
+                <div class="tab-panel" data-tab="Overview" aria-hidden="false">
+                    <h3>Overview</h3>
+                    <p>Summary and high-level description will appear here!</p>
+                </div>
+                <div class="tab-panel" data-tab="Detailed Explanation" aria-hidden="true">
+                    <h3>Detailed Explanation</h3>
+                    <p>A step-by-step breakdown will appear here!</p>
+                </div>
+                <div class="tab-panel" data-tab="Time Complexity" aria-hidden="true">
+                    <h3>Time Complexity</h3>
+                    <p>Estimated time complexity details will appear here!</p>
+                </div>
+                <div class="tab-panel" data-tab="Suggestions" aria-hidden="true">
+                    <h3>Suggestions</h3>
+                    <p>Readability, naming and refactoring suggestions will appear here!</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+    <script src="/client/scripts/ui.js"></script>
+    <script src="/client/scripts/api.js"></script>
+</body>
+</html>
